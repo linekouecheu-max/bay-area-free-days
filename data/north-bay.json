@@ -1,0 +1,87 @@
+{
+  "region": "North Bay",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "Muir Woods National Monument",
+      "city": "Mill Valley",
+      "category": "park",
+      "url": "https://www.nps.gov/planyourvisit/fee-free-parks.htm",
+      "kids_note": "under 16 always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "dates", "dates": ["2027-02-15", "2027-06-14", "2027-08-25", "2027-10-27", "2027-11-11"],
+         "who": "everyone",
+         "reservation": "paid parking or shuttle reservation still required (gomuirwoods.com)",
+         "notes": "National Park fee-free day, waives the $15 adult entrance fee. The NPS page says free days apply to US citizens and permanent residents"}
+      ]
+    },
+    {
+      "name": "Charles M. Schulz Museum",
+      "city": "Santa Rosa",
+      "category": "museum",
+      "url": "https://schulzmuseum.org/calendar/",
+      "kids_note": "3 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "dates", "dates": ["2027-02-28"], "hours": "10 AM to 5 PM", "who": "everyone",
+         "notes": "Free Day at the Museum with hands-on activities. A fall free day is usually added later"}
+      ]
+    },
+    {
+      "name": "Marine Mammal Center",
+      "city": "Sausalito",
+      "category": "aquarium",
+      "url": "https://www.marinemammalcenter.org/",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "who": "everyone",
+         "reservation": "free ticket must be reserved online ahead, spots fill fast",
+         "notes": "Seal and sea lion hospital in the Marin Headlands; check open days when booking"}
+      ]
+    },
+    {
+      "name": "Bay Model Visitor Center",
+      "city": "Sausalito",
+      "category": "science",
+      "url": "https://www.spn.usace.army.mil/Missions/Recreation/Bay-Model-Visitor-Center/",
+      "confidence": "unverified",
+      "rules": [
+        {"type": "always", "hours": "Roughly Tuesday to Saturday, 9 AM to 3 PM", "who": "everyone",
+         "notes": "Giant working model of the Bay. Call 415-289-3007 for hours"}
+      ]
+    },
+    {
+      "name": "WildCare courtyard",
+      "city": "San Rafael",
+      "category": "zoo",
+      "url": "https://www.discoverwildcare.org/visit/",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Monday and Tuesday 11 AM to 4 PM, Wednesday to Sunday 10 AM to 4 PM", "who": "everyone",
+         "notes": "Rescued wildlife; pelican feeding at 3:30 PM. Admission price is not posted, call 415-456-7283"}
+      ]
+    },
+    {
+      "name": "Point Reyes National Seashore",
+      "city": "Point Reyes Station",
+      "category": "park",
+      "url": "https://www.nps.gov/pore/planyourvisit/fees.htm",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "who": "everyone", "notes": "No entrance fee"}
+      ]
+    },
+    {
+      "name": "Sonoma TrainTown Railroad",
+      "city": "Sonoma",
+      "category": "other",
+      "url": "https://www.traintown.com/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Weekends 10 AM to 4 PM in winter, weather permitting", "who": "everyone",
+         "notes": "Free entry and parking; the train ($9.75) and rides ($4.25) are paid"}
+      ]
+    }
+  ]
+}

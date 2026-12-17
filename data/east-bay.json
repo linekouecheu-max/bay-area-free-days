@@ -1,0 +1,162 @@
+{
+  "region": "East Bay",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "Oakland Museum of California (OMCA)",
+      "city": "Oakland",
+      "category": "museum",
+      "url": "https://museumca.org/first-sundays/",
+      "kids_note": "12 and under free every day",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "sun", "hours": "11 AM to 5 PM", "who": "everyone",
+         "reservation": "online reservation encouraged, walk-ups first come first served",
+         "notes": "First Sundays: free general admission to the Art, History and Natural Sciences galleries; special exhibitions may cost extra"}
+      ]
+    },
+    {
+      "name": "BAMPFA (Berkeley Art Museum and Pacific Film Archive)",
+      "city": "Berkeley",
+      "category": "museum",
+      "url": "https://bampfa.org/visit",
+      "kids_note": "13 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "thu", "hours": "11 AM to 7 PM", "who": "everyone",
+         "notes": "Free First Thursdays, galleries only; films are ticketed separately"}
+      ]
+    },
+    {
+      "name": "Chabot Space & Science Center telescope nights",
+      "city": "Oakland",
+      "category": "science",
+      "url": "https://chabotspace.org/events/free-telescope-viewings/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Fridays and Saturdays, 7:30 to 10:30 PM", "who": "everyone",
+         "notes": "Observatory deck telescopes only (the museum itself is paid). Weather permitting, check the same day"}
+      ]
+    },
+    {
+      "name": "Tilden Little Farm",
+      "city": "Berkeley",
+      "category": "farm",
+      "url": "https://www.ebparks.org/parks/venues/little-farm",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "who": "everyone",
+         "notes": "Free entry and parking. Feeding the animals is no longer allowed, so leave the celery at home"}
+      ]
+    },
+    {
+      "name": "Crab Cove Visitor Center and Aquarium",
+      "city": "Alameda",
+      "category": "aquarium",
+      "url": "https://www.ebparks.org/parks/visitor-centers/crab-cove",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Wednesday to Sunday, 10 AM to 4 PM (5 PM March to October)", "who": "everyone",
+         "notes": "Bay aquarium with weekend fish feeding at 3 PM. Parking $5 when the kiosk is staffed"}
+      ]
+    },
+    {
+      "name": "Coyote Hills Visitor Center",
+      "city": "Fremont",
+      "category": "other",
+      "url": "https://www.ebparks.org/parks/coyote-hills",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Wednesday to Sunday, 10 AM to 4 PM", "who": "everyone",
+         "notes": "Parking $5 per vehicle"}
+      ]
+    },
+    {
+      "name": "Sulphur Creek Nature Center",
+      "city": "Hayward",
+      "category": "zoo",
+      "url": "https://www.haywardrec.org/129/Nature---Sulphur-Creek-Nature-Center",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Tuesday to Sunday, 10 AM to 4 PM", "who": "everyone",
+         "notes": "Free admission and parking. Small wildlife rehab center with live native animals"}
+      ]
+    },
+    {
+      "name": "Hayward Shoreline Interpretive Center",
+      "city": "Hayward",
+      "category": "other",
+      "url": "https://www.haywardrec.org/129/Nature---Sulphur-Creek-Nature-Center",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Friday to Sunday, 9 AM to 3 PM", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Rosie the Riveter Visitor Education Center",
+      "city": "Richmond",
+      "category": "museum",
+      "url": "https://www.nps.gov/rori/planyourvisit/hours.htm",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Daily, 10 AM to 5 PM", "who": "everyone",
+         "notes": "Junior Ranger program. Closed Thanksgiving, Christmas and New Year's Day"}
+      ]
+    },
+    {
+      "name": "John Muir National Historic Site",
+      "city": "Martinez",
+      "category": "museum",
+      "url": "https://www.nps.gov/jomu/planyourvisit/fees.htm",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Tuesday to Saturday, 10 AM to 5 PM", "who": "everyone",
+         "notes": "Historic house, orchards and a Junior Ranger program"}
+      ]
+    },
+    {
+      "name": "Museum on Main",
+      "city": "Pleasanton",
+      "category": "museum",
+      "url": "https://www.museumonmain.org/visit",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Tuesday to Saturday, 10 AM to 4 PM", "who": "everyone",
+         "notes": "Donations welcome"}
+      ]
+    },
+    {
+      "name": "Dublin Heritage Park & Museums",
+      "city": "Dublin",
+      "category": "museum",
+      "url": "https://dublin.ca.gov/269/Dublin-Heritage-Park-and-Museums",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Museums: Tuesday 4 to 8 PM, Saturday and Sunday 10 AM to 2 PM; grounds open daily", "who": "everyone",
+         "notes": "City pages disagree on museum hours, call 925-452-2100 to confirm"}
+      ]
+    },
+    {
+      "name": "Lawrence Livermore Discovery Center",
+      "city": "Livermore",
+      "category": "science",
+      "url": "https://www.llnl.gov/community-education/discovery-center",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Monday to Friday, noon to 4 PM", "who": "everyone",
+         "notes": "Weekdays only. Adults need a REAL ID or passport"}
+      ]
+    },
+    {
+      "name": "UC Museum of Paleontology T. rex",
+      "city": "Berkeley",
+      "category": "museum",
+      "url": "https://ucmp.berkeley.edu/about/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "who": "everyone",
+         "notes": "Full T. rex skeleton and a few fossil displays in the Valley Life Sciences Building, open whenever the building is. A short stop, best on a weekday"}
+      ]
+    }
+  ]
+}

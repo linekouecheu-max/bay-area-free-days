@@ -1,0 +1,167 @@
+{
+  "region": "South Bay / Peninsula",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "San Jose Museum of Art",
+      "city": "San Jose",
+      "category": "museum",
+      "url": "https://sjmusart.org/hours-and-admission",
+      "kids_note": "17 and under always free",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "6 to 9 PM", "who": "everyone",
+         "except_dates": ["2027-01-01"], "notes": "First Fridays: free admission after 6 PM"}
+      ]
+    },
+    {
+      "name": "San Mateo County History Museum",
+      "city": "Redwood City",
+      "category": "museum",
+      "url": "https://historysmc.org/discounts/",
+      "kids_note": "5 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "10 AM to 4 PM", "who": "everyone",
+         "except_dates": ["2027-01-01"], "notes": "Free First Fridays, usually with a kids' craft and storytime"}
+      ]
+    },
+    {
+      "name": "Intel Museum",
+      "city": "Santa Clara",
+      "category": "science",
+      "url": "https://www.intel.com/content/www/us/en/company-overview/intel-museum.html",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Monday to Friday, 9 AM to 5 PM", "who": "everyone",
+         "notes": "Free admission and parking. Closed weekends; call 408-765-5050 to confirm it is open"}
+      ]
+    },
+    {
+      "name": "Triton Museum of Art",
+      "city": "Santa Clara",
+      "category": "museum",
+      "url": "https://www.tritonmuseum.org/visit",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Tuesday to Sunday, 11 AM to 4:30 PM", "who": "everyone",
+         "notes": "Free admission and parking"}
+      ]
+    },
+    {
+      "name": "History Park (History San Jose)",
+      "city": "San Jose",
+      "category": "park",
+      "url": "https://historysanjose.org/plan-your-visit/history-park/",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Grounds daily 9 AM to 4 PM; historic houses Saturday and Sunday, noon to 3:45 PM",
+         "who": "everyone", "notes": "Special events may charge"}
+      ]
+    },
+    {
+      "name": "Japanese Friendship Garden (Kelley Park)",
+      "city": "San Jose",
+      "category": "garden",
+      "url": "https://www.sanjoseca.gov/Home/Components/FacilityDirectory/FacilityDirectory/2835/2028",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Daily, 10 AM to sunset", "who": "everyone",
+         "notes": "Garden is free; Kelley Park charges for parking"}
+      ]
+    },
+    {
+      "name": "Emma Prusch Farm Park",
+      "city": "San Jose",
+      "category": "farm",
+      "url": "https://www.sanjoseca.gov/Home/Components/FacilityDirectory/FacilityDirectory/2180/2028",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Daily, 8:30 AM to sunset", "who": "everyone",
+         "notes": "Farm animals; no admission or parking fee"}
+      ]
+    },
+    {
+      "name": "Deer Hollow Farm (Rancho San Antonio)",
+      "city": "Cupertino",
+      "category": "farm",
+      "url": "https://www.deerhollowfarm.org/?p=28",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Tuesday and Thursday to Sunday 8 AM to 4 PM, Wednesday 8 AM to 1 PM", "who": "everyone",
+         "notes": "About a 1-mile flat walk from the parking lot, which fills early on weekends"}
+      ]
+    },
+    {
+      "name": "Cantor Arts Center (Stanford)",
+      "city": "Stanford",
+      "category": "museum",
+      "url": "https://museum.stanford.edu/visit",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Monday and Friday 11 to 6, Thursday 11 to 8, weekends 10 to 5", "who": "everyone",
+         "notes": "Closed Tuesday and Wednesday"}
+      ]
+    },
+    {
+      "name": "Anderson Collection at Stanford",
+      "city": "Stanford",
+      "category": "museum",
+      "url": "https://anderson.stanford.edu/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Thursday to Monday, 11 AM to 5 PM", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Museum of American Heritage",
+      "city": "Palo Alto",
+      "category": "museum",
+      "url": "https://www.moah.org/visit",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Friday to Sunday, 11 AM to 4 PM", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Elizabeth F. Gamble Garden",
+      "city": "Palo Alto",
+      "category": "garden",
+      "url": "https://www.gamblegarden.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Daily during daylight", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Los Altos History Museum",
+      "city": "Los Altos",
+      "category": "museum",
+      "url": "https://www.losaltoshistory.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Thursday to Sunday, noon to 4 PM", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Sanchez Adobe and Woodside Store",
+      "city": "Pacifica / Woodside",
+      "category": "museum",
+      "url": "https://historysmc.org/plan-your-visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Tuesday and Thursday 10 to 4, weekends noon to 4", "who": "everyone"}
+      ]
+    },
+    {
+      "name": "Fitzgerald Marine Reserve tide pools",
+      "city": "Moss Beach",
+      "category": "park",
+      "url": "https://www.smcgov.org/parks/fitzgerald-marine-reserve-hours",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "hours": "Daily from 8 AM", "who": "everyone", "notes": "Go at low tide"}
+      ]
+    }
+  ]
+}

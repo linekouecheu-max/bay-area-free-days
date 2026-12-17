@@ -1,0 +1,61 @@
+{
+  "region": "Bay Area-wide",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "Bank of America Museums on Us weekend",
+      "city": "Oakland, SF, San Jose, Mountain View, Sonoma, Napa",
+      "category": "museum",
+      "url": "https://about.bankofamerica.com/en/making-an-impact/museums-on-us-partners",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "dates",
+          "dates": [
+            "2027-01-02",
+            "2027-01-03",
+            "2027-02-06",
+            "2027-02-07",
+            "2027-03-06",
+            "2027-03-07",
+            "2027-04-03",
+            "2027-04-04",
+            "2027-05-01",
+            "2027-05-02",
+            "2027-06-05",
+            "2027-06-06",
+            "2027-07-03",
+            "2027-07-04",
+            "2027-08-07",
+            "2027-08-08",
+            "2027-09-04",
+            "2027-09-05",
+            "2027-10-02",
+            "2027-10-03",
+            "2027-11-06",
+            "2027-11-07",
+            "2027-12-04",
+            "2027-12-05"
+          ],
+          "who": "Bank of America cardholders",
+          "notes": "First full weekend of each month: one free general admission per cardholder with photo ID at Oakland Museum of California, de Young, Legion of Honor, San Jose Museum of Art, The Tech Interactive, Computer History Museum, Sonoma Valley Museum of Art and Napa Valley Museum. Dates are worked out from the rule; check the partner list before you go"
+        }
+      ]
+    },
+    {
+      "name": "California State Parks library pass",
+      "city": "200+ state parks",
+      "category": "park",
+      "url": "https://www.parks.ca.gov/?page_id=30806",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "who": "California library cardholders",
+          "reservation": "check the pass out from your local library",
+          "notes": "Free day-use entry for one vehicle (up to 9 people) at state parks such as Mt. Tamalpais, Samuel P. Taylor and Half Moon Bay beaches. Libraries also offer free museum passes through Discover & Go"
+        }
+      ]
+    }
+  ]
+}

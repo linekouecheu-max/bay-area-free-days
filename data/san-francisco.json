@@ -1,0 +1,303 @@
+{
+  "region": "San Francisco",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "de Young Museum",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://www.famsf.org/visit/free-reduced-admission",
+      "kids_note": "17 and under always free for the permanent collection",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "weekly",
+          "weekday": "sat",
+          "who": "Bay Area residents",
+          "reservation": "book online ahead or redeem on-site",
+          "notes": "Permanent collection only; bring ID showing a Bay Area address. Not offered during Bouquets to Art week (early March)"
+        },
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "tue",
+          "who": "everyone",
+          "reservation": "book online ahead or redeem on-site",
+          "notes": "Permanent collection only. Not offered during Bouquets to Art week"
+        }
+      ]
+    },
+    {
+      "name": "Legion of Honor",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://www.famsf.org/visit/free-reduced-admission",
+      "kids_note": "17 and under always free for the permanent collection",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "weekly",
+          "weekday": "sat",
+          "who": "Bay Area residents",
+          "reservation": "book online ahead or redeem on-site",
+          "notes": "Permanent collection only; bring ID showing a Bay Area address. Not offered during Bouquets to Art week (early March)"
+        },
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "tue",
+          "who": "everyone",
+          "reservation": "book online ahead or redeem on-site",
+          "notes": "Permanent collection only. Not offered during Bouquets to Art week"
+        }
+      ]
+    },
+    {
+      "name": "San Francisco Zoo & Gardens",
+      "city": "San Francisco",
+      "category": "zoo",
+      "url": "https://www.sfzoo.org/event/sf-resident-free-day/",
+      "kids_note": "under 2 always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "dates",
+          "dates": [
+            "2027-01-06",
+            "2027-02-03",
+            "2027-03-03"
+          ],
+          "hours": "9:30 AM to 3:30 PM",
+          "who": "SF residents",
+          "notes": "First Wednesday of the month; ID with an SF address, one free admission per ID. Dates after March 2027 not announced yet"
+        }
+      ]
+    },
+    {
+      "name": "Asian Art Museum",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://about.asianart.org/plan-your-visit/",
+      "kids_note": "12 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "sun",
+          "hours": "10 AM to 5 PM",
+          "who": "everyone",
+          "reservation": "reserving a ticket online is advised",
+          "notes": "General admission free; special exhibitions $10. Closed New Year's Day"
+        }
+      ]
+    },
+    {
+      "name": "SFMOMA",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://sfmoma.org/free-days",
+      "kids_note": "18 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 2,
+          "weekday": "sun",
+          "hours": "10 AM to 5 PM",
+          "who": "Bay Area residents",
+          "except_dates": [
+            "2027-01-10"
+          ],
+          "reservation": "tickets released about two weeks ahead, reserve online",
+          "notes": "Free Second Sundays, starting Feb 14, 2027. Surcharged exhibitions cost extra"
+        },
+        {
+          "type": "dates",
+          "dates": [
+            "2027-03-28"
+          ],
+          "who": "up to 2 adults with a child",
+          "reservation": "tickets available two weeks ahead",
+          "notes": "Free Family Day"
+        }
+      ]
+    },
+    {
+      "name": "Conservatory of Flowers",
+      "city": "San Francisco",
+      "category": "garden",
+      "url": "https://gggp.org/tickets/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "tue",
+          "hours": "10 AM to 4:30 PM, last entry 4 PM",
+          "who": "everyone",
+          "except_dates": [
+            "2027-02-02"
+          ]
+        },
+        {
+          "type": "always",
+          "who": "SF residents",
+          "notes": "Proof of SF address needed. Closed Wednesdays, and closed Jan 20 to Feb 4, 2027 for maintenance"
+        }
+      ]
+    },
+    {
+      "name": "San Francisco Botanical Garden",
+      "city": "San Francisco",
+      "category": "garden",
+      "url": "https://gggp.org/tickets/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 2,
+          "weekday": "tue",
+          "who": "everyone",
+          "notes": "Free all day"
+        },
+        {
+          "type": "dates",
+          "dates": [
+            "2026-12-25",
+            "2027-01-01",
+            "2027-11-25",
+            "2027-12-25"
+          ],
+          "who": "everyone",
+          "notes": "Free on Thanksgiving, Christmas and New Year's Day"
+        },
+        {
+          "type": "always",
+          "hours": "7:30 to 9 AM daily for everyone",
+          "notes": "SF residents free all day, every day, with proof of address"
+        }
+      ]
+    },
+    {
+      "name": "Japanese Tea Garden",
+      "city": "San Francisco",
+      "category": "garden",
+      "url": "https://gggp.org/tickets/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "hours": "9 to 10 AM on Mondays, Wednesdays and Fridays for everyone",
+          "notes": "SF residents free all day with proof of address. Check whether a time slot must be reserved"
+        }
+      ]
+    },
+    {
+      "name": "Museum of the African Diaspora (MoAD)",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://www.moadsf.org/visit",
+      "kids_note": "12 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 2,
+          "weekday": "sat",
+          "hours": "11 AM to 5 PM",
+          "who": "everyone",
+          "reservation": "free registration offered, walk-ins welcome",
+          "notes": "Community Day, all exhibitions free. Occasionally closed between exhibitions"
+        }
+      ]
+    },
+    {
+      "name": "Museum of Craft and Design",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://sfmcd.org/visit/",
+      "kids_note": "12 and under always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "thu",
+          "hours": "12 to 5 PM",
+          "who": "everyone",
+          "months": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12
+          ],
+          "notes": "Free First Thursdays"
+        }
+      ]
+    },
+    {
+      "name": "Cable Car Museum",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://www.cablecarmuseum.org/info.html",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "Closed Mondays and major holidays"
+        }
+      ]
+    },
+    {
+      "name": "Randall Museum",
+      "city": "San Francisco",
+      "category": "science",
+      "url": "https://randallmuseum.org/about-us/directions-hours/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "Live animals and model trains. Tuesday to Saturday 10 AM to 5 PM, closed Sunday and Monday"
+        }
+      ]
+    },
+    {
+      "name": "Presidio Tunnel Tops and Outpost playground",
+      "city": "San Francisco",
+      "category": "other",
+      "url": "https://presidio.gov/explore/attractions/presidio-tunnel-tops",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "No tickets needed. The Outpost and Field Station keep their own hours"
+        }
+      ]
+    },
+    {
+      "name": "Musée Mécanique",
+      "city": "San Francisco",
+      "category": "other",
+      "url": "https://museemecanique.com/",
+      "confidence": "unverified",
+      "rules": [
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "Free entry at Pier 45; the antique arcade games take quarters"
+        }
+      ]
+    }
+  ]
+}
