@@ -1,12 +1,28 @@
 # Bay Area Free Days
 
 A small agent that emails you when museums, zoos, aquariums, gardens and science centers
-around the San Francisco Bay Area are free to visit.
+from the North Bay down to Santa Cruz and Monterey are free or discounted for families.
 
-- **Every Friday morning**: one email listing everything free over the next 7 days, plus the always-free spots.
-- **Every other morning**: a heads-up email if something is free **tomorrow** (about 24 hours ahead). No email on days with nothing coming up.
+- **Every Friday morning**: one email that leads with **this weekend**, then the week ahead, then the
+  always-free spots, then paid attractions where young kids are free or an everyday discount applies.
+- **Every other morning**: a heads-up if something is free or discounted **tomorrow**. No email on days with nothing coming up.
 
 It runs on GitHub Actions at 15:00 UTC (7am Pacific in winter, 8am in summer). There is no server to maintain.
+
+## Changing the timing
+
+Edit [`config.json`](config.json):
+
+| Setting | Default | Meaning |
+| --- | --- | --- |
+| `digest_weekday` | `"fri"` | Day the weekly list goes out (`"thu"` for a Thursday list) |
+| `reminder_lead_days` | `1` | How many days ahead the heads-up arrives (`2` = two days before, `0` = same morning) |
+| `send_reminders` | `true` | `false` sends only the weekly list |
+
+The time of day is the `cron` line in [`.github/workflows/free-days.yml`](.github/workflows/free-days.yml), in UTC.
+For a Thursday-evening list, set `digest_weekday` to `"thu"` and the cron to `"0 2 * * *"` (6pm Pacific in winter,
+7pm in summer). The agent works out the day in Pacific time, so reminders then arrive the evening before as well;
+set `reminder_lead_days` to `1` to keep them pointing at the next day.
 
 ## One-time setup
 
@@ -34,6 +50,9 @@ Attractions live in [`data/`](data), one JSON file per region. Each attraction h
 | `monthly_weekday` | e.g. first Sunday of the month | `nth` (1 to 5, or -1 for last), `weekday` (`mon`..`sun`) |
 | `weekly` | Every week on a day | `weekday` |
 | `dates` | Specific announced dates | `dates`: `["2027-03-14", ...]` |
+
+Every rule can also carry a `deal`: `free` (the default), `discount` (with a `price` such as `"$5 per person"`),
+or `kids_free` (a standing policy such as "kids 2 and under", set in `who`). An attraction can list its `regular_price`.
 
 Optional on any rule: `who` (e.g. "Bay Area residents"), `hours`, `reservation`, `notes`,
 `months` (only applies in these months, e.g. `[6, 7, 8]`), `except_dates` (skip these dates),

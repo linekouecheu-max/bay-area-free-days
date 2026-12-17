@@ -10,8 +10,17 @@
       "kids_note": "17 and under always free",
       "confidence": "partially verified",
       "rules": [
-        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "6 to 9 PM", "who": "everyone",
-         "except_dates": ["2027-01-01"], "notes": "First Fridays: free admission after 6 PM"}
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "fri",
+          "hours": "6 to 9 PM",
+          "who": "everyone",
+          "except_dates": [
+            "2027-01-01"
+          ],
+          "notes": "First Fridays: free admission after 6 PM"
+        }
       ]
     },
     {
@@ -22,8 +31,17 @@
       "kids_note": "5 and under always free",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "10 AM to 4 PM", "who": "everyone",
-         "except_dates": ["2027-01-01"], "notes": "Free First Fridays, usually with a kids' craft and storytime"}
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "fri",
+          "hours": "10 AM to 4 PM",
+          "who": "everyone",
+          "except_dates": [
+            "2027-01-01"
+          ],
+          "notes": "Free First Fridays, usually with a kids' craft and storytime"
+        }
       ]
     },
     {
@@ -33,8 +51,12 @@
       "url": "https://www.intel.com/content/www/us/en/company-overview/intel-museum.html",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Monday to Friday, 9 AM to 5 PM", "who": "everyone",
-         "notes": "Free admission and parking. Closed weekends; call 408-765-5050 to confirm it is open"}
+        {
+          "type": "always",
+          "hours": "Monday to Friday, 9 AM to 5 PM",
+          "who": "everyone",
+          "notes": "Free admission and parking. Closed weekends; call 408-765-5050 to confirm it is open"
+        }
       ]
     },
     {
@@ -44,8 +66,12 @@
       "url": "https://www.tritonmuseum.org/visit",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Tuesday to Sunday, 11 AM to 4:30 PM", "who": "everyone",
-         "notes": "Free admission and parking"}
+        {
+          "type": "always",
+          "hours": "Tuesday to Sunday, 11 AM to 4:30 PM",
+          "who": "everyone",
+          "notes": "Free admission and parking"
+        }
       ]
     },
     {
@@ -55,8 +81,12 @@
       "url": "https://historysanjose.org/plan-your-visit/history-park/",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Grounds daily 9 AM to 4 PM; historic houses Saturday and Sunday, noon to 3:45 PM",
-         "who": "everyone", "notes": "Special events may charge"}
+        {
+          "type": "always",
+          "hours": "Grounds daily 9 AM to 4 PM; historic houses Saturday and Sunday, noon to 3:45 PM",
+          "who": "everyone",
+          "notes": "Special events may charge"
+        }
       ]
     },
     {
@@ -66,8 +96,12 @@
       "url": "https://www.sanjoseca.gov/Home/Components/FacilityDirectory/FacilityDirectory/2835/2028",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Daily, 10 AM to sunset", "who": "everyone",
-         "notes": "Garden is free; Kelley Park charges for parking"}
+        {
+          "type": "always",
+          "hours": "Daily, 10 AM to sunset",
+          "who": "everyone",
+          "notes": "Garden is free; Kelley Park charges for parking"
+        }
       ]
     },
     {
@@ -77,8 +111,12 @@
       "url": "https://www.sanjoseca.gov/Home/Components/FacilityDirectory/FacilityDirectory/2180/2028",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Daily, 8:30 AM to sunset", "who": "everyone",
-         "notes": "Farm animals; no admission or parking fee"}
+        {
+          "type": "always",
+          "hours": "Daily, 8:30 AM to sunset",
+          "who": "everyone",
+          "notes": "Farm animals; no admission or parking fee"
+        }
       ]
     },
     {
@@ -88,8 +126,12 @@
       "url": "https://www.deerhollowfarm.org/?p=28",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Tuesday and Thursday to Sunday 8 AM to 4 PM, Wednesday 8 AM to 1 PM", "who": "everyone",
-         "notes": "About a 1-mile flat walk from the parking lot, which fills early on weekends"}
+        {
+          "type": "always",
+          "hours": "Tuesday and Thursday to Sunday 8 AM to 4 PM, Wednesday 8 AM to 1 PM",
+          "who": "everyone",
+          "notes": "About a 1-mile flat walk from the parking lot, which fills early on weekends"
+        }
       ]
     },
     {
@@ -99,8 +141,12 @@
       "url": "https://museum.stanford.edu/visit",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Monday and Friday 11 to 6, Thursday 11 to 8, weekends 10 to 5", "who": "everyone",
-         "notes": "Closed Tuesday and Wednesday"}
+        {
+          "type": "always",
+          "hours": "Monday and Friday 11 to 6, Thursday 11 to 8, weekends 10 to 5",
+          "who": "everyone",
+          "notes": "Closed Tuesday and Wednesday"
+        }
       ]
     },
     {
@@ -110,7 +156,11 @@
       "url": "https://anderson.stanford.edu/visit/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Thursday to Monday, 11 AM to 5 PM", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Thursday to Monday, 11 AM to 5 PM",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -120,7 +170,11 @@
       "url": "https://www.moah.org/visit",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Friday to Sunday, 11 AM to 4 PM", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Friday to Sunday, 11 AM to 4 PM",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -130,7 +184,11 @@
       "url": "https://www.gamblegarden.org/visit/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Daily during daylight", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Daily during daylight",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -140,7 +198,11 @@
       "url": "https://www.losaltoshistory.org/visit/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Thursday to Sunday, noon to 4 PM", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Thursday to Sunday, noon to 4 PM",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -150,7 +212,11 @@
       "url": "https://historysmc.org/plan-your-visit/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Tuesday and Thursday 10 to 4, weekends noon to 4", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Tuesday and Thursday 10 to 4, weekends noon to 4",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -160,8 +226,227 @@
       "url": "https://www.smcgov.org/parks/fitzgerald-marine-reserve-hours",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Daily from 8 AM", "who": "everyone", "notes": "Go at low tide"}
+        {
+          "type": "always",
+          "hours": "Daily from 8 AM",
+          "who": "everyone",
+          "notes": "Go at low tide"
+        }
       ]
+    },
+    {
+      "name": "The Tech Interactive",
+      "city": "San Jose",
+      "category": "science",
+      "url": "https://www.thetech.org/visit/discounts-promotions/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "reduced rate in the final hour before closing",
+          "notes": "in person only, amount not published"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "military families",
+          "price": "member free; guests $5 off adult, $3 off child"
+        }
+      ],
+      "regular_price": "adult $38, child 3-17 $28"
+    },
+    {
+      "name": "Children's Discovery Museum of San Jose",
+      "city": "San Jose",
+      "category": "museum",
+      "url": "https://www.cdm.org/hours-pricing/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "babies under 1"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$5 per person, up to 4",
+          "notes": "in person with card and photo ID"
+        }
+      ],
+      "regular_price": "about $22 ages 1+"
+    },
+    {
+      "name": "Happy Hollow Park & Zoo",
+      "city": "San Jose",
+      "category": "zoo",
+      "url": "https://happyhollow.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 2"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "Oakland Zoo and SF Zoo members",
+          "price": "$11",
+          "notes": "reciprocal rate for up to 2 adults and 4 children"
+        }
+      ],
+      "regular_price": "$22 ages 2-59; parking $10"
+    },
+    {
+      "name": "Computer History Museum",
+      "city": "Mountain View",
+      "category": "museum",
+      "url": "https://computerhistory.org/plan-your-visit/discounts/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 7 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "free for up to 4 people",
+          "notes": "show card and photo ID"
+        }
+      ],
+      "regular_price": "adult $21.50, child 8-10 $6"
+    },
+    {
+      "name": "Rosicrucian Egyptian Museum",
+      "city": "San Jose",
+      "category": "museum",
+      "url": "https://egyptianmuseum.org/admissions-hours",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 6 and under"
+        }
+      ],
+      "regular_price": "adult $15, child 7-17 $10"
+    },
+    {
+      "name": "Palo Alto Junior Museum & Zoo",
+      "city": "Palo Alto",
+      "category": "zoo",
+      "url": "https://www.paloaltozoo.org/Visit",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "babies under 12 months"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "$12 per person on weekday afternoons",
+          "notes": "not during school holiday breaks"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT, WIC and Medi-Cal families",
+          "price": "$3 per person"
+        }
+      ],
+      "regular_price": "$16 per person"
+    },
+    {
+      "name": "CuriOdyssey",
+      "city": "San Mateo",
+      "category": "science",
+      "url": "https://curiodyssey.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "infants under 18 months"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT, SNAP and WIC families",
+          "price": "free",
+          "notes": "at the door, any open day"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "military families",
+          "price": "50% off"
+        }
+      ],
+      "regular_price": "adult $29.95, child $24.95; park entry $6 per car"
+    },
+    {
+      "name": "Hiller Aviation Museum",
+      "city": "San Carlos",
+      "category": "museum",
+      "url": "https://www.hiller.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 3 and under"
+        }
+      ],
+      "regular_price": "adult $22, youth 5-17 $14"
+    },
+    {
+      "name": "Filoli Historic House & Garden",
+      "city": "Woodside",
+      "category": "garden",
+      "url": "https://filoli.org/visit/tickets/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "SNAP EBT cardholders",
+          "price": "4 free tickets",
+          "notes": "email Filoli ahead to reserve"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
+        }
+      ],
+      "regular_price": "from about $39 adult"
+    },
+    {
+      "name": "Gilroy Gardens Family Theme Park",
+      "city": "Gilroy",
+      "category": "park",
+      "url": "https://www.gilroygardens.org/single-day-tickets/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 2 and under"
+        }
+      ],
+      "regular_price": "2026 gate price $80; cheaper online in advance"
     }
   ]
 }

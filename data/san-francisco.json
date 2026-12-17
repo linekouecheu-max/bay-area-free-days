@@ -57,7 +57,6 @@
       "city": "San Francisco",
       "category": "zoo",
       "url": "https://www.sfzoo.org/event/sf-resident-free-day/",
-      "kids_note": "under 2 always free",
       "confidence": "verified on official site",
       "rules": [
         {
@@ -70,8 +69,34 @@
           "hours": "9:30 AM to 3:30 PM",
           "who": "SF residents",
           "notes": "First Wednesday of the month; ID with an SF address, one free admission per ID. Dates after March 2027 not announced yet"
+        },
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 2"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$5 per ticket, up to 4 ($3 for SF residents)",
+          "notes": "in person at the ticket windows"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "$2 less on weekdays than weekends"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
         }
-      ]
+      ],
+      "regular_price": "adult $32 to $34, child 2-11 $22 to $24; parking $15 to $20"
     },
     {
       "name": "Asian Art Museum",
@@ -120,8 +145,21 @@
           "who": "up to 2 adults with a child",
           "reservation": "tickets available two weeks ahead",
           "notes": "Free Family Day"
+        },
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "everyone 18 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
         }
-      ]
+      ],
+      "regular_price": "adult $30"
     },
     {
       "name": "Conservatory of Flowers",
@@ -298,6 +336,143 @@
           "notes": "Free entry at Pier 45; the antique arcade games take quarters"
         }
       ]
+    },
+    {
+      "name": "California Academy of Sciences",
+      "city": "San Francisco",
+      "category": "science",
+      "url": "https://www.calacademy.org/hours-admission",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 2 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$5 per person, up to 4",
+          "notes": "buy online or at the ticket window"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "$4 to $6 less per ticket on non-peak days",
+          "notes": "peak pricing applies in summer, spring break and holiday periods"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
+        }
+      ],
+      "regular_price": "adult $49, child 3-12 $39 ($4 to $6 more on peak days)"
+    },
+    {
+      "name": "Exploratorium",
+      "city": "San Francisco",
+      "category": "science",
+      "url": "https://www.exploratorium.edu/visit/reduced-rates",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 3 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT, Medi-Cal and WIC cardholders",
+          "price": "$5 per person, up to 4",
+          "notes": "on site only, with card and photo ID"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
+        }
+      ],
+      "regular_price": "adult $39.95, youth 4-17 $29.95"
+    },
+    {
+      "name": "Aquarium of the Bay",
+      "city": "San Francisco",
+      "category": "aquarium",
+      "url": "https://www.aquariumofthebay.org/tickets/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 3 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$5 per person, up to 4"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "Family Combo saves over 20%",
+          "notes": "minimum 3 tickets, buy online"
+        }
+      ],
+      "regular_price": "about adult $28 to $30, child 4-12 $20"
+    },
+    {
+      "name": "Walt Disney Family Museum",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://www.waltdisney.org/visit/admission",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 5 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "military families",
+          "price": "free",
+          "notes": "with ID at the ticket desk"
+        }
+      ],
+      "regular_price": "adult $30, youth 6-17 $15"
+    },
+    {
+      "name": "Children's Creativity Museum",
+      "city": "San Francisco",
+      "category": "museum",
+      "url": "https://creativity.org/hours-admission/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "babies under 1"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "Museums for All cardholders",
+          "price": "reduced price, up to 4 people",
+          "notes": "price not posted, call 415-820-3320"
+        }
+      ],
+      "regular_price": "$20 per person age 1+"
     }
   ]
 }

@@ -1,0 +1,204 @@
+{
+  "region": "Santa Cruz / Monterey",
+  "last_verified": "2026-12-17",
+  "attractions": [
+    {
+      "name": "Monterey Bay Aquarium",
+      "city": "Monterey",
+      "category": "aquarium",
+      "url": "https://www.montereybayaquarium.org/visit/admission-tickets",
+      "regular_price": "adult $65, youth 5-17 $50",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 4 and under",
+         "notes": "a free ticket is still needed for each child, book it with the paid tickets"},
+        {"type": "always", "deal": "discount", "price": "free for the cardholder plus 3 guests", "who": "SNAP/CalFresh EBT cardholders",
+         "notes": "Museums for All, in person at the Main Entrance with EBT card and photo ID"}
+      ]
+    },
+    {
+      "name": "Santa Cruz Museum of Natural History",
+      "city": "Santa Cruz",
+      "category": "museum",
+      "url": "https://www.santacruzmuseum.org/visit/",
+      "regular_price": "adult $5",
+      "kids_note": "under 18 always free",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "11 AM to 4 PM", "who": "everyone",
+         "except_dates": ["2027-01-01"], "notes": "Free First Friday"},
+        {"type": "always", "deal": "kids_free", "who": "kids under 18", "notes": "closed Mondays"}
+      ]
+    },
+    {
+      "name": "Santa Cruz Museum of Art & History (MAH)",
+      "city": "Santa Cruz",
+      "category": "museum",
+      "url": "https://www.santacruzmah.org/visit",
+      "regular_price": "suggested $10",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "fri", "hours": "noon to 8 PM", "who": "everyone",
+         "except_dates": ["2027-01-01"], "notes": "Free First Friday; 2027 dates not posted yet"},
+        {"type": "always", "deal": "kids_free", "who": "kids under 5"},
+        {"type": "always", "deal": "discount", "price": "pay what you wish", "who": "everyone",
+         "notes": "no one is turned away; special ticketed exhibitions excluded"}
+      ]
+    },
+    {
+      "name": "Santa Cruz Children's Museum of Discovery",
+      "city": "Capitola",
+      "category": "museum",
+      "url": "https://www.sccmod.org/hours-admission",
+      "regular_price": "$12 per person",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "weekly", "weekday": "thu", "deal": "discount", "price": "$6 (half price)", "hours": "10 AM to noon",
+         "who": "toddlers ages 1-2", "remind": false, "notes": "Thursday morning toddler half-price entry"},
+        {"type": "always", "deal": "kids_free", "who": "infants under 1", "notes": "closed Tuesday and Sunday"},
+        {"type": "always", "deal": "discount", "price": "$5 per person", "who": "EBT/WIC cardholders"}
+      ]
+    },
+    {
+      "name": "UC Santa Cruz Arboretum & Botanic Garden",
+      "city": "Santa Cruz",
+      "category": "garden",
+      "url": "https://arboretum.ucsc.edu/visit/",
+      "regular_price": "adult $13, youth 4-17 $7",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "monthly_weekday", "nth": 1, "weekday": "tue", "hours": "9 AM to 5 PM", "who": "everyone",
+         "notes": "First Tuesday Community Day, free all day"},
+        {"type": "always", "deal": "kids_free", "who": "kids under 4"}
+      ]
+    },
+    {
+      "name": "Seymour Marine Discovery Center",
+      "city": "Santa Cruz",
+      "category": "aquarium",
+      "url": "https://seymourcenter.ucsc.edu/visit/tickets/",
+      "regular_price": "about adult $12, child 3-17 $9",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 2 and under", "notes": "open Tuesday to Sunday, 10 AM to 4 PM"}
+      ]
+    },
+    {
+      "name": "Santa Cruz Beach Boardwalk",
+      "city": "Santa Cruz",
+      "category": "other",
+      "url": "https://beachboardwalk.com/tickets-and-passes/",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "who": "everyone",
+         "notes": "No entrance fee, you pay only for rides and games. Winter is weekends and holidays only; summer discount ride nights for 2027 not announced yet"}
+      ]
+    },
+    {
+      "name": "Roaring Camp Railroads",
+      "city": "Felton",
+      "category": "other",
+      "url": "https://www.roaringcamp.com/faq",
+      "regular_price": "steam train adult $42.35, child 2-12 $26.45",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "who": "everyone",
+         "notes": "Grounds are free except during special events; parking $10. Train rides are paid"},
+        {"type": "always", "deal": "kids_free", "who": "kids under 2", "notes": "on the steam train"}
+      ]
+    },
+    {
+      "name": "Wilder Ranch State Park ranch tour",
+      "city": "Santa Cruz",
+      "category": "farm",
+      "url": "https://www.parks.ca.gov/?page_id=549",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Saturdays and Sundays at 1 PM", "who": "everyone",
+         "notes": "Free tour of the historic dairy ranch, meet in the Visitor Center. Parking is $10 per vehicle"}
+      ]
+    },
+    {
+      "name": "Pacific Grove Monarch Sanctuary",
+      "city": "Pacific Grove",
+      "category": "park",
+      "url": "https://www.pgmuseum.org/monarchs",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "hours": "Daily, sunrise to sunset", "who": "everyone",
+         "notes": "Monarch butterflies mid-October to February only; numbers are low this season"}
+      ]
+    },
+    {
+      "name": "Pacific Grove Museum of Natural History",
+      "city": "Pacific Grove",
+      "category": "museum",
+      "url": "http://www.pgmuseum.org/plan-your-visit",
+      "regular_price": "adult $12, youth 4-18 $8",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 3 and under"},
+        {"type": "always", "deal": "discount", "price": "$2 off", "who": "anyone with a Monterey Bay Aquarium ticket",
+         "notes": "free for Monterey County residents"}
+      ]
+    },
+    {
+      "name": "Monterey Museum of Art",
+      "city": "Monterey",
+      "category": "museum",
+      "url": "https://www.montereyart.org/visit/",
+      "regular_price": "adult $15",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 18 and under",
+         "notes": "open Thursday to Sunday; closed Dec 21, 2026 to Jan 6, 2027. Free Family Fun Days most months, dates not posted"}
+      ]
+    },
+    {
+      "name": "MY Museum (Monterey County Youth Museum)",
+      "city": "Monterey",
+      "category": "museum",
+      "url": "http://www.mymuseum.org/first-time-visit",
+      "regular_price": "$10 per person",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids under 2"},
+        {"type": "always", "deal": "discount", "price": "$2 per person, up to 4 people", "who": "EBT cardholders"}
+      ]
+    },
+    {
+      "name": "National Steinbeck Center",
+      "city": "Salinas",
+      "category": "museum",
+      "url": "https://www.steinbeck.org/visit/",
+      "regular_price": "adult $15, child 6-17 $7",
+      "confidence": "verified on official site",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 5 and under"}
+      ]
+    },
+    {
+      "name": "Monterey Zoo",
+      "city": "Salinas",
+      "category": "zoo",
+      "url": "https://www.montereyzoo.org/",
+      "regular_price": "ages 15+ $37.75, ages 2-14 $27.50",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids under 2"}
+      ]
+    },
+    {
+      "name": "Elkhorn Slough Reserve",
+      "city": "Watsonville",
+      "category": "park",
+      "url": "https://wildlife.ca.gov/Lands/Places-to-Visit/Elkhorn-Slough-ER",
+      "regular_price": "adults free or about $4, sources differ",
+      "confidence": "partially verified",
+      "rules": [
+        {"type": "always", "deal": "kids_free", "who": "kids 16 and under", "hours": "Wednesday to Sunday, 9 AM to 5 PM",
+         "notes": "free docent walks Saturday and Sunday at 10 and 11 AM"}
+      ]
+    }
+  ]
+}

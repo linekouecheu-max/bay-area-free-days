@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Bay Area free days agent.
 
-Every Friday: emails the list of attractions that are free over the next 7 days.
-Every other day: emails a heads-up if something is free tomorrow (24 hours ahead).
+Every Friday: emails the free and discounted family attractions for the weekend and week ahead.
+Every other day: emails a heads-up if something is free or discounted tomorrow.
+The day and lead time are set in config.json.
 
 Standard library only. Attractions live in data/*.json.
 """
@@ -26,7 +27,27 @@ except Exception:  # pragma: no cover
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WEEKDAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
-REGION_ORDER = ["San Francisco", "East Bay", "South Bay / Peninsula", "North Bay", "Bay Area-wide"]
+REGION_ORDER = ["San Francisco", "East Bay", "South Bay / Peninsula", "North Bay",
+                "Santa Cruz / Monterey", "Bay Area-wide"]
+DEALS = ("free", "discount", "kids_free")
+
+
+DEFAULT_CONFIG = {
+    "digest_weekday": "fri",     # day the weekly list goes out
+    "reminder_lead_days": 1,     # heads-up this many days before a free or discount day
+    "send_reminders": True,      # set to false for the weekly list only
+}
+
+
+def load_config(path=None):
+    config = dict(DEFAULT_CONFIG)
+    path = path or os.path.join(HERE, "config.json")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            config.update(json.load(f))
+    if config["digest_weekday"] not in WEEKDAYS:
+        sys.exit("config.json: digest_weekday must be one of %s" % ", ".join(WEEKDAYS))
+    return config
 
 
 # ---------- data ----------
@@ -55,6 +76,8 @@ def validate(attractions):
             t = r.get("type")
             if t not in ("always", "monthly_weekday", "weekly", "dates"):
                 problems.append("%s: unknown rule type %r" % (name, t))
+            if r.get("deal", "free") not in DEALS:
+                problems.append("%s: unknown deal %r" % (name, r.get("deal")))
             if t in ("monthly_weekday", "weekly") and r.get("weekday") not in WEEKDAYS:
                 problems.append("%s: bad weekday %r" % (name, r.get("weekday")))
             if t == "monthly_weekday" and r.get("nth") not in (1, 2, 3, 4, 5, -1):
@@ -116,9 +139,40 @@ def free_on(attractions, day, include_always=False):
 
 
 def always_free(attractions):
-    out = [(a, r) for a in attractions for r in a["rules"] if r["type"] == "always"]
+    out = [(a, r) for a in attractions for r in a["rules"]
+           if r["type"] == "always" and r.get("deal", "free") == "free"]
     out.sort(key=lambda h: (_region_rank(h[0]), h[0]["name"]))
     return out
+
+
+def standing_deals(attractions):
+    """Paid attractions with an everyday deal: (attraction, [rules]) for kids-free ages and discounts."""
+    out = []
+    for a in attractions:
+        rules = [r for r in a["rules"] if r["type"] == "always" and r.get("deal", "free") != "free"]
+        if rules:
+            out.append((a, rules))
+    out.sort(key=lambda h: (_region_rank(h[0]), h[0]["name"]))
+    return out
+
+
+def _standing_summary(a, rules):
+    parts = []
+    for r in sorted(rules, key=lambda r: r.get("deal") != "kids_free"):
+        who = r.get("who") or "everyone"
+        if r.get("deal") == "kids_free":
+            bit = "%s free" % (who[0].upper() + who[1:])
+        else:
+            bit = "%s: %s" % (who[0].upper() + who[1:], r.get("price") or "discount")
+        extra = [x for x in (r.get("hours"), r.get("reservation"), r.get("notes")) if x]
+        if extra:
+            bit += " (%s)" % "; ".join(extra)
+        parts.append(bit)
+    if a.get("regular_price"):
+        parts.append("Regular price: " + a["regular_price"])
+    if a.get("confidence", "").startswith(("partial", "unver")):
+        parts.append("not fully confirmed, check the site")
+    return parts
 
 
 def _region_rank(a):
@@ -140,6 +194,8 @@ def _who(rule):
 def _details(a, r):
     """Short text fragments describing the conditions of a free entry."""
     parts = []
+    if r.get("deal") == "discount":
+        parts.append("DISCOUNT: " + (r.get("price") or "reduced price"))
     if r.get("hours"):
         parts.append(r["hours"])
     if _who(r):
@@ -150,6 +206,8 @@ def _details(a, r):
         parts.append(r["notes"])
     if a.get("kids_note"):
         parts.append("Kids: " + a["kids_note"])
+    if r.get("deal") == "discount" and a.get("regular_price"):
+        parts.append("regular price " + a["regular_price"])
     if a.get("confidence", "").startswith(("partial", "unver")):
         parts.append("not fully confirmed, check the site")
     return parts
@@ -171,6 +229,11 @@ def html_entry(a, r):
         badge = (' <span style="background:#fff3cd;color:#664d03;border-radius:10px;'
                  'padding:1px 8px;font-size:12px;white-space:nowrap">%s</span>' % html.escape(who))
         details = [d for d in details if d != "for " + who]
+    if r.get("deal") == "discount":
+        label = "DISCOUNT: " + (r.get("price") or "reduced price")
+        badge = (' <span style="background:#dbeafe;color:#1e40af;border-radius:10px;padding:1px 8px;'
+                 'font-size:12px;white-space:nowrap">%s</span>' % html.escape(label[10:])) + badge
+        details = [d for d in details if d != label]
     out = ('<li style="margin:0 0 10px"><a href="%s" style="color:#0b57d0;font-weight:600;'
            'text-decoration:none">%s</a> <span style="color:#666">· %s</span>%s'
            % (html.escape(a["url"], quote=True), html.escape(a["name"]), html.escape(a["city"]), badge))
@@ -219,48 +282,104 @@ def _wrap_html(title, body):
             'margin-top:24px">%s</p></div>' % (html.escape(title), body, html.escape(FOOTER_TEXT)))
 
 
+def _standing_text(deals):
+    out = []
+    for region, items in _grouped(deals):
+        out.append("[%s]" % region)
+        for a, rules in items:
+            out.append("- %s (%s)\n    %s\n    %s" % (a["name"], a["city"],
+                                                  "; ".join(_standing_summary(a, rules)), a["url"]))
+    return "\n".join(out)
+
+
+def _standing_html(deals):
+    out = []
+    for region, items in _grouped(deals):
+        out.append('<div style="font-size:12px;letter-spacing:.06em;text-transform:uppercase;'
+                   'color:#888;margin:12px 0 4px">%s</div><ul style="margin:0;padding-left:20px">'
+                   % html.escape(region))
+        for a, rules in items:
+            out.append('<li style="margin:0 0 10px"><a href="%s" style="color:#0b57d0;font-weight:600;'
+                       'text-decoration:none">%s</a> <span style="color:#666">· %s</span>'
+                       '<div style="color:#444;font-size:14px">%s</div></li>'
+                       % (html.escape(a["url"], quote=True), html.escape(a["name"]), html.escape(a["city"]),
+                          html.escape("; ".join(_standing_summary(a, rules)))))
+        out.append("</ul>")
+    return "".join(out)
+
+
+def _section(label, color="#f3f4f6", size=17):
+    return ('<h2 style="font-size:%dpx;margin:24px 0 0;padding:6px 10px;background:%s;'
+            'border-radius:6px">%s</h2>' % (size, color, html.escape(label)))
+
+
 def build_digest(attractions, today):
-    """Friday list: today through the next 6 days, plus the always-free list."""
+    """Weekly list: the coming weekend first, then the rest of the next 7 days, then standing deals."""
     days = [today + dt.timedelta(days=i) for i in range(7)]
-    title = "Free with the kids: %s to %s" % (
+    weekend = [d for d in days if d.weekday() >= 5]
+    weekdays = [d for d in days if d.weekday() < 5]
+    title = "Free and discounted with the kids: %s to %s" % (
         "%s %d" % (days[0].strftime("%b"), days[0].day), "%s %d" % (days[-1].strftime("%b"), days[-1].day))
-    text, body, total = [title, ""], [], 0
-    for i, day in enumerate(days):
-        hits = free_on(attractions, day)
-        if not hits:
-            continue
-        total += len(hits)
-        label = fmt_day(day) + (" (today)" if i == 0 else " (tomorrow)" if i == 1 else "")
-        text += [label.upper(), _text_list(hits), ""]
-        body.append('<h2 style="font-size:17px;margin:22px 0 0;padding:6px 10px;background:%s;'
-                    'border-radius:6px">%s</h2>%s'
-                    % ("#e6f4ea" if i <= 1 else "#f3f4f6", html.escape(label), _html_list(hits)))
-    if not total:
-        text += ["No special free days this week. The always-free spots below are still open.", ""]
-        body.append("<p>No special free days this week. The always-free spots below are still open.</p>")
+    text, body = [title, ""], []
+    counts = {"free": 0, "discount": 0}
+
+    def add_days(group, heading, color):
+        rows_text, rows_html = [], []
+        for day in group:
+            hits = free_on(attractions, day)
+            if not hits:
+                continue
+            for _, r in hits:
+                counts[r.get("deal", "free") if r.get("deal", "free") in counts else "free"] += 1
+            offset = (day - today).days
+            label = fmt_day(day) + (" (today)" if offset == 0 else " (tomorrow)" if offset == 1 else "")
+            rows_text += [label.upper(), _text_list(hits), ""]
+            rows_html.append('<h3 style="font-size:15px;margin:16px 0 0;color:#111">%s</h3>%s'
+                             % (html.escape(label), _html_list(hits)))
+        if rows_text:
+            text.extend(["=== %s ===" % heading.upper(), ""] + rows_text)
+            body.append(_section(heading, color, 18) + "".join(rows_html))
+
+    add_days(weekend, "This weekend", "#e6f4ea")
+    add_days(weekdays, "During the week", "#f3f4f6")
+    if not (counts["free"] or counts["discount"]):
+        msg = "No special free or discount days this week. The everyday options below still apply."
+        text += [msg, ""]
+        body.append("<p>%s</p>" % msg)
     always = always_free(attractions)
     if always:
-        text += ["ALWAYS FREE", _text_list(always), ""]
-        body.append('<h2 style="font-size:17px;margin:26px 0 0;padding:6px 10px;background:#f3f4f6;'
-                    'border-radius:6px">Always free</h2>%s' % _html_list(always))
+        text += ["=== ALWAYS FREE ===", "", _text_list(always), ""]
+        body.append(_section("Always free") + _html_list(always))
+    deals = standing_deals(attractions)
+    if deals:
+        text += ["=== KIDS FREE AND EVERYDAY DISCOUNTS ===", "", _standing_text(deals), ""]
+        body.append(_section("Kids free and everyday discounts") + _standing_html(deals))
     text.append(FOOTER_TEXT)
-    intro = '<p style="color:#555;margin:0 0 8px">%d free-admission option%s over the next 7 days.</p>' % (
-        total, "" if total == 1 else "s")
+    summary = "%d free" % counts["free"]
+    if counts["discount"]:
+        summary += " and %d discounted" % counts["discount"]
+    intro = '<p style="color:#555;margin:0 0 8px">%s option%s over the next 7 days.</p>' % (
+        summary, "" if counts["free"] + counts["discount"] == 1 else "s")
     return title, "\n".join(text), _wrap_html(title, intro + "".join(body))
 
 
-def build_reminder(attractions, today):
-    """24-hour heads-up for tomorrow. Returns None when nothing is free tomorrow."""
-    tomorrow = today + dt.timedelta(days=1)
-    hits = [(a, r) for a, r in free_on(attractions, tomorrow) if r.get("remind", True)]
+def build_reminder(attractions, today, lead_days=1):
+    """Heads-up for the day that is lead_days away. Returns None when nothing is on."""
+    target = today + dt.timedelta(days=lead_days)
+    hits = [(a, r) for a, r in free_on(attractions, target) if r.get("remind", True)]
     if not hits:
         return None
-    names = [a["name"] for a, _ in hits]
-    short = names[0] if len(names) == 1 else "%s + %d more" % (names[0], len(names) - 1)
-    title = "Free tomorrow: %s" % short
-    heading = "Free tomorrow, %s" % fmt_day(tomorrow)
-    text = "\n".join([heading, "", _text_list(hits), "", FOOTER_TEXT])
-    return title, text, _wrap_html(heading, _html_list(hits))
+    hits.sort(key=lambda h: h[1].get("deal", "free") != "free")  # free first for the subject line
+    kind = "Free" if hits[0][1].get("deal", "free") == "free" else "Discount"
+    hits_sorted = sorted(hits, key=lambda h: (_region_rank(h[0]), h[0]["name"]))
+    first = hits[0][0]["name"]
+    short = first if len(hits) == 1 else "%s + %d more" % (first, len(hits) - 1)
+    when = "tomorrow" if lead_days == 1 else "today" if lead_days == 0 else "on " + target.strftime("%A")
+    title = "%s %s: %s" % (kind, when, short)
+    heading = "%s %s, %s" % ("Free and discounted" if any(r.get("deal") == "discount" for _, r in hits)
+                             else "Free", when, fmt_day(target))
+    text = "\n".join([heading, "", _text_list(hits_sorted), "", FOOTER_TEXT])
+    return title, text, _wrap_html(heading, _html_list(hits_sorted))
 
 
 # ---------- delivery ----------
@@ -291,7 +410,7 @@ def pacific_today():
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     p.add_argument("--mode", choices=["auto", "digest", "reminder", "validate"], default="auto",
-                   help="auto = Friday list on Fridays, 24-hour reminder on other days")
+                   help="auto = weekly list on the digest day, reminder on other days")
     p.add_argument("--date", help="pretend today is YYYY-MM-DD (Pacific)")
     p.add_argument("--dry-run", action="store_true", help="print instead of sending")
     p.add_argument("--html-out", help="with --dry-run, also write the HTML email to this file")
@@ -305,14 +424,24 @@ def main(argv=None):
         print("%d attractions OK" % len(attractions))
         return
 
+    config = load_config()
     today = dt.date.fromisoformat(args.date) if args.date else pacific_today()
     mode = args.mode
     if mode == "auto":
-        mode = "digest" if today.weekday() == 4 else "reminder"
+        if today.weekday() == WEEKDAYS.index(config["digest_weekday"]):
+            mode = "digest"
+        elif config["send_reminders"]:
+            mode = "reminder"
+        else:
+            print("%s: reminders are switched off in config.json, no email sent." % today)
+            return
 
-    message = build_digest(attractions, today) if mode == "digest" else build_reminder(attractions, today)
+    if mode == "digest":
+        message = build_digest(attractions, today)
+    else:
+        message = build_reminder(attractions, today, int(config["reminder_lead_days"]))
     if message is None:
-        print("%s: nothing free tomorrow, no email sent." % today)
+        print("%s: nothing coming up, no email sent." % today)
         return
     subject, text, html_body = message
     if args.dry_run:

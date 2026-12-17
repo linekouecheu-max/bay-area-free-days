@@ -10,10 +10,19 @@
       "kids_note": "under 16 always free",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "dates", "dates": ["2027-02-15", "2027-06-14", "2027-08-25", "2027-10-27", "2027-11-11"],
-         "who": "everyone",
-         "reservation": "paid parking or shuttle reservation still required (gomuirwoods.com)",
-         "notes": "National Park fee-free day, waives the $15 adult entrance fee. The NPS page says free days apply to US citizens and permanent residents"}
+        {
+          "type": "dates",
+          "dates": [
+            "2027-02-15",
+            "2027-06-14",
+            "2027-08-25",
+            "2027-10-27",
+            "2027-11-11"
+          ],
+          "who": "everyone",
+          "reservation": "paid parking or shuttle reservation still required (gomuirwoods.com)",
+          "notes": "National Park fee-free day, waives the $15 adult entrance fee. The NPS page says free days apply to US citizens and permanent residents"
+        }
       ]
     },
     {
@@ -21,12 +30,30 @@
       "city": "Santa Rosa",
       "category": "museum",
       "url": "https://schulzmuseum.org/calendar/",
-      "kids_note": "3 and under always free",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "dates", "dates": ["2027-02-28"], "hours": "10 AM to 5 PM", "who": "everyone",
-         "notes": "Free Day at the Museum with hands-on activities. A fall free day is usually added later"}
-      ]
+        {
+          "type": "dates",
+          "dates": [
+            "2027-02-28"
+          ],
+          "hours": "10 AM to 5 PM",
+          "who": "everyone",
+          "notes": "Free Day at the Museum with hands-on activities. A fall free day is usually added later"
+        },
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 3 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$4 per person, up to 4"
+        }
+      ],
+      "regular_price": "adult $15, youth 4-18 $7"
     },
     {
       "name": "Marine Mammal Center",
@@ -35,9 +62,12 @@
       "url": "https://www.marinemammalcenter.org/",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "who": "everyone",
-         "reservation": "free ticket must be reserved online ahead, spots fill fast",
-         "notes": "Seal and sea lion hospital in the Marin Headlands; check open days when booking"}
+        {
+          "type": "always",
+          "who": "everyone",
+          "reservation": "free ticket must be reserved online ahead, spots fill fast",
+          "notes": "Seal and sea lion hospital in the Marin Headlands; check open days when booking"
+        }
       ]
     },
     {
@@ -47,8 +77,12 @@
       "url": "https://www.spn.usace.army.mil/Missions/Recreation/Bay-Model-Visitor-Center/",
       "confidence": "unverified",
       "rules": [
-        {"type": "always", "hours": "Roughly Tuesday to Saturday, 9 AM to 3 PM", "who": "everyone",
-         "notes": "Giant working model of the Bay. Call 415-289-3007 for hours"}
+        {
+          "type": "always",
+          "hours": "Roughly Tuesday to Saturday, 9 AM to 3 PM",
+          "who": "everyone",
+          "notes": "Giant working model of the Bay. Call 415-289-3007 for hours"
+        }
       ]
     },
     {
@@ -58,8 +92,12 @@
       "url": "https://www.discoverwildcare.org/visit/",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Monday and Tuesday 11 AM to 4 PM, Wednesday to Sunday 10 AM to 4 PM", "who": "everyone",
-         "notes": "Rescued wildlife; pelican feeding at 3:30 PM. Admission price is not posted, call 415-456-7283"}
+        {
+          "type": "always",
+          "hours": "Monday and Tuesday 11 AM to 4 PM, Wednesday to Sunday 10 AM to 4 PM",
+          "who": "everyone",
+          "notes": "Rescued wildlife; pelican feeding at 3:30 PM. Admission price is not posted, call 415-456-7283"
+        }
       ]
     },
     {
@@ -69,7 +107,11 @@
       "url": "https://www.nps.gov/pore/planyourvisit/fees.htm",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "who": "everyone", "notes": "No entrance fee"}
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "No entrance fee"
+        }
       ]
     },
     {
@@ -79,9 +121,77 @@
       "url": "https://www.traintown.com/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Weekends 10 AM to 4 PM in winter, weather permitting", "who": "everyone",
-         "notes": "Free entry and parking; the train ($9.75) and rides ($4.25) are paid"}
+        {
+          "type": "always",
+          "hours": "Weekends 10 AM to 4 PM in winter, weather permitting",
+          "who": "everyone",
+          "notes": "Free entry and parking; the train ($9.75) and rides ($4.25) are paid"
+        }
       ]
+    },
+    {
+      "name": "Bay Area Discovery Museum",
+      "city": "Sausalito",
+      "category": "museum",
+      "url": "https://bayareadiscoverymuseum.org/visit",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "babies under 1"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT, SNAP and WIC cardholders",
+          "price": "$5 per ticket, up to 4"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "military and veterans",
+          "price": "$5 off, up to 4 guests"
+        }
+      ],
+      "regular_price": "$25 ages 1-64"
+    },
+    {
+      "name": "Children's Museum of Sonoma County",
+      "city": "Santa Rosa",
+      "category": "museum",
+      "url": "https://www.cmosc.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "infants under 12 months"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$4 per person, up to 6",
+          "notes": "$9 with WIC or Medi-Cal; a donation of any amount is also accepted in place of admission"
+        }
+      ],
+      "regular_price": "$18 per person 12 months+"
+    },
+    {
+      "name": "Six Flags Discovery Kingdom",
+      "city": "Vallejo",
+      "category": "park",
+      "url": "https://www.sixflags.com/discoverykingdom/daily-tickets",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 2 and under"
+        }
+      ],
+      "regular_price": "from $39 online"
     }
   ]
 }

@@ -10,9 +10,15 @@
       "kids_note": "12 and under free every day",
       "confidence": "partially verified",
       "rules": [
-        {"type": "monthly_weekday", "nth": 1, "weekday": "sun", "hours": "11 AM to 5 PM", "who": "everyone",
-         "reservation": "online reservation encouraged, walk-ups first come first served",
-         "notes": "First Sundays: free general admission to the Art, History and Natural Sciences galleries; special exhibitions may cost extra"}
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "sun",
+          "hours": "11 AM to 5 PM",
+          "who": "everyone",
+          "reservation": "online reservation encouraged, walk-ups first come first served",
+          "notes": "First Sundays: free general admission to the Art, History and Natural Sciences galleries; special exhibitions may cost extra"
+        }
       ]
     },
     {
@@ -23,8 +29,14 @@
       "kids_note": "13 and under always free",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "monthly_weekday", "nth": 1, "weekday": "thu", "hours": "11 AM to 7 PM", "who": "everyone",
-         "notes": "Free First Thursdays, galleries only; films are ticketed separately"}
+        {
+          "type": "monthly_weekday",
+          "nth": 1,
+          "weekday": "thu",
+          "hours": "11 AM to 7 PM",
+          "who": "everyone",
+          "notes": "Free First Thursdays, galleries only; films are ticketed separately"
+        }
       ]
     },
     {
@@ -34,8 +46,12 @@
       "url": "https://chabotspace.org/events/free-telescope-viewings/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Fridays and Saturdays, 7:30 to 10:30 PM", "who": "everyone",
-         "notes": "Observatory deck telescopes only (the museum itself is paid). Weather permitting, check the same day"}
+        {
+          "type": "always",
+          "hours": "Fridays and Saturdays, 7:30 to 10:30 PM",
+          "who": "everyone",
+          "notes": "Observatory deck telescopes only (the museum itself is paid). Weather permitting, check the same day"
+        }
       ]
     },
     {
@@ -45,8 +61,11 @@
       "url": "https://www.ebparks.org/parks/venues/little-farm",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "who": "everyone",
-         "notes": "Free entry and parking. Feeding the animals is no longer allowed, so leave the celery at home"}
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "Free entry and parking. Feeding the animals is no longer allowed, so leave the celery at home"
+        }
       ]
     },
     {
@@ -56,8 +75,12 @@
       "url": "https://www.ebparks.org/parks/visitor-centers/crab-cove",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Wednesday to Sunday, 10 AM to 4 PM (5 PM March to October)", "who": "everyone",
-         "notes": "Bay aquarium with weekend fish feeding at 3 PM. Parking $5 when the kiosk is staffed"}
+        {
+          "type": "always",
+          "hours": "Wednesday to Sunday, 10 AM to 4 PM (5 PM March to October)",
+          "who": "everyone",
+          "notes": "Bay aquarium with weekend fish feeding at 3 PM. Parking $5 when the kiosk is staffed"
+        }
       ]
     },
     {
@@ -67,8 +90,12 @@
       "url": "https://www.ebparks.org/parks/coyote-hills",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Wednesday to Sunday, 10 AM to 4 PM", "who": "everyone",
-         "notes": "Parking $5 per vehicle"}
+        {
+          "type": "always",
+          "hours": "Wednesday to Sunday, 10 AM to 4 PM",
+          "who": "everyone",
+          "notes": "Parking $5 per vehicle"
+        }
       ]
     },
     {
@@ -78,8 +105,12 @@
       "url": "https://www.haywardrec.org/129/Nature---Sulphur-Creek-Nature-Center",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Tuesday to Sunday, 10 AM to 4 PM", "who": "everyone",
-         "notes": "Free admission and parking. Small wildlife rehab center with live native animals"}
+        {
+          "type": "always",
+          "hours": "Tuesday to Sunday, 10 AM to 4 PM",
+          "who": "everyone",
+          "notes": "Free admission and parking. Small wildlife rehab center with live native animals"
+        }
       ]
     },
     {
@@ -89,7 +120,11 @@
       "url": "https://www.haywardrec.org/129/Nature---Sulphur-Creek-Nature-Center",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Friday to Sunday, 9 AM to 3 PM", "who": "everyone"}
+        {
+          "type": "always",
+          "hours": "Friday to Sunday, 9 AM to 3 PM",
+          "who": "everyone"
+        }
       ]
     },
     {
@@ -99,8 +134,12 @@
       "url": "https://www.nps.gov/rori/planyourvisit/hours.htm",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Daily, 10 AM to 5 PM", "who": "everyone",
-         "notes": "Junior Ranger program. Closed Thanksgiving, Christmas and New Year's Day"}
+        {
+          "type": "always",
+          "hours": "Daily, 10 AM to 5 PM",
+          "who": "everyone",
+          "notes": "Junior Ranger program. Closed Thanksgiving, Christmas and New Year's Day"
+        }
       ]
     },
     {
@@ -110,8 +149,12 @@
       "url": "https://www.nps.gov/jomu/planyourvisit/fees.htm",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Tuesday to Saturday, 10 AM to 5 PM", "who": "everyone",
-         "notes": "Historic house, orchards and a Junior Ranger program"}
+        {
+          "type": "always",
+          "hours": "Tuesday to Saturday, 10 AM to 5 PM",
+          "who": "everyone",
+          "notes": "Historic house, orchards and a Junior Ranger program"
+        }
       ]
     },
     {
@@ -121,8 +164,12 @@
       "url": "https://www.museumonmain.org/visit",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "hours": "Tuesday to Saturday, 10 AM to 4 PM", "who": "everyone",
-         "notes": "Donations welcome"}
+        {
+          "type": "always",
+          "hours": "Tuesday to Saturday, 10 AM to 4 PM",
+          "who": "everyone",
+          "notes": "Donations welcome"
+        }
       ]
     },
     {
@@ -132,8 +179,12 @@
       "url": "https://dublin.ca.gov/269/Dublin-Heritage-Park-and-Museums",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Museums: Tuesday 4 to 8 PM, Saturday and Sunday 10 AM to 2 PM; grounds open daily", "who": "everyone",
-         "notes": "City pages disagree on museum hours, call 925-452-2100 to confirm"}
+        {
+          "type": "always",
+          "hours": "Museums: Tuesday 4 to 8 PM, Saturday and Sunday 10 AM to 2 PM; grounds open daily",
+          "who": "everyone",
+          "notes": "City pages disagree on museum hours, call 925-452-2100 to confirm"
+        }
       ]
     },
     {
@@ -143,8 +194,12 @@
       "url": "https://www.llnl.gov/community-education/discovery-center",
       "confidence": "partially verified",
       "rules": [
-        {"type": "always", "hours": "Monday to Friday, noon to 4 PM", "who": "everyone",
-         "notes": "Weekdays only. Adults need a REAL ID or passport"}
+        {
+          "type": "always",
+          "hours": "Monday to Friday, noon to 4 PM",
+          "who": "everyone",
+          "notes": "Weekdays only. Adults need a REAL ID or passport"
+        }
       ]
     },
     {
@@ -154,9 +209,224 @@
       "url": "https://ucmp.berkeley.edu/about/visit/",
       "confidence": "verified on official site",
       "rules": [
-        {"type": "always", "who": "everyone",
-         "notes": "Full T. rex skeleton and a few fossil displays in the Valley Life Sciences Building, open whenever the building is. A short stop, best on a weekday"}
+        {
+          "type": "always",
+          "who": "everyone",
+          "notes": "Full T. rex skeleton and a few fossil displays in the Valley Life Sciences Building, open whenever the building is. A short stop, best on a weekday"
+        }
       ]
+    },
+    {
+      "name": "Oakland Zoo",
+      "city": "Oakland",
+      "category": "zoo",
+      "url": "https://www.oaklandzoo.org/plan-your-visit/tickets",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 2"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "Bay Area residents with EBT or WIC",
+          "price": "$5 adult, $3 child, plus free parking",
+          "notes": "Bay to Zoo: reserve online ahead for weekends"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "cheaper on quiet days and when booked further ahead",
+          "notes": "tickets go on sale 28 days ahead and never get cheaper closer to the date"
+        }
+      ],
+      "regular_price": "varies by day; parking $15 in advance"
+    },
+    {
+      "name": "Chabot Space & Science Center",
+      "city": "Oakland",
+      "category": "science",
+      "url": "https://chabotspace.org/visit/plan-your-visit/discounts-and-reciprocal-memberships/",
+      "confidence": "partially verified",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT and WIC cardholders",
+          "price": "$1 per person, up to 4",
+          "notes": "at the front desk with card and ID"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass",
+          "notes": "reserve through Discover & Go at your library; limited availability"
+        }
+      ],
+      "regular_price": "adult $24, child 2-12 $19"
+    },
+    {
+      "name": "Lawrence Hall of Science",
+      "city": "Berkeley",
+      "category": "science",
+      "url": "https://lawrencehallofscience.org/visitors/plan-your-visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 2 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT and WIC cardholders",
+          "price": "free",
+          "notes": "bring your card, no reservation needed"
+        }
+      ],
+      "regular_price": "$27 ages 3+"
+    },
+    {
+      "name": "Children's Fairyland",
+      "city": "Oakland",
+      "category": "park",
+      "url": "https://fairyland.org/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "weekly",
+          "weekday": "fri",
+          "deal": "discount",
+          "price": "$5 kids, $10 adults",
+          "who": "Oakland residents",
+          "remind": false,
+          "notes": "510 Fridays, walk-up only with an Oakland-address ID. Weather permitting"
+        },
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "babies under 1"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT, SNAP and WIC cardholders",
+          "price": "$5 per person, up to 8"
+        }
+      ],
+      "regular_price": "adult $20, child 1-17 $18"
+    },
+    {
+      "name": "Lindsay Wildlife Experience",
+      "city": "Walnut Creek",
+      "category": "zoo",
+      "url": "https://lindsaywildlife.org/hours-prices-directions/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 2"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$3 per person, up to 4"
+        }
+      ],
+      "regular_price": "adult $20, child 2-17 $17"
+    },
+    {
+      "name": "UC Botanical Garden at Berkeley",
+      "city": "Berkeley",
+      "category": "garden",
+      "url": "https://botanicalgarden.berkeley.edu/visit/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 4 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$3 per person, up to 4"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "library cardholders",
+          "price": "free pass for 1 adult and 1 youth",
+          "notes": "Discover & Go, once a year"
+        }
+      ],
+      "regular_price": "adult $18, youth 5-17 $8"
+    },
+    {
+      "name": "Ardenwood Historic Farm",
+      "city": "Fremont",
+      "category": "farm",
+      "url": "https://www.ebparks.org/parks/ardenwood",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 4"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "everyone",
+          "price": "adult $4, child $2 on the lowest-price days",
+          "notes": "every open day mid-November to March; Tuesday, Wednesday and Saturday the rest of the year. Closed Mondays"
+        }
+      ],
+      "regular_price": "adult $4 to $6, child 4-17 $2 to $4"
+    },
+    {
+      "name": "USS Hornet Sea, Air & Space Museum",
+      "city": "Alameda",
+      "category": "museum",
+      "url": "https://uss-hornet.org/tickets/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids 6 and under"
+        },
+        {
+          "type": "always",
+          "deal": "discount",
+          "who": "EBT cardholders",
+          "price": "$2 off per visitor"
+        }
+      ],
+      "regular_price": "adult $25, youth 7-17 $12"
+    },
+    {
+      "name": "Blackhawk Museum",
+      "city": "Danville",
+      "category": "museum",
+      "url": "https://blackhawkmuseum.org/admission/",
+      "confidence": "verified on official site",
+      "rules": [
+        {
+          "type": "always",
+          "deal": "kids_free",
+          "who": "kids under 6"
+        }
+      ],
+      "regular_price": "adult $20"
     }
   ]
 }

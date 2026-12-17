@@ -55,8 +55,27 @@ class MessageTests(unittest.TestCase):
         subject, text, _ = fd.build_digest(self.data, dt.date(2027, 1, 1))
         self.assertIn("Jan 1 to Jan 7", subject)
         self.assertIn("SUNDAY, JANUARY 3", text)
+        self.assertLess(text.index("THIS WEEKEND"), text.index("ALWAYS FREE"))
         self.assertIn("Always Farm", text)
         self.assertIn("Quiet Garden", text)
+
+    def test_discounts_and_kids_free(self):
+        data = self.data + [attraction(
+            "Paid Zoo",
+            {"type": "weekly", "weekday": "wed", "deal": "discount", "price": "$5 per person"},
+            {"type": "always", "deal": "kids_free", "who": "kids 2 and under"},
+            {"type": "always", "deal": "discount", "who": "EBT cardholders", "price": "$3"},
+            regular_price="adult $25")]
+        _, text, html_body = fd.build_digest(data, dt.date(2027, 1, 1))
+        self.assertIn("DISCOUNT: $5 per person", text)
+        self.assertIn("Kids 2 and under free; EBT cardholders: $3; Regular price: adult $25", text)
+        self.assertNotIn("Paid Zoo", fd._text_list(fd.always_free(data)))
+        subject, _, _ = fd.build_reminder(data, dt.date(2027, 1, 5))
+        self.assertTrue(subject.startswith("Discount tomorrow: Paid Zoo"))
+
+    def test_lead_days(self):
+        subject, _, _ = fd.build_reminder(self.data, dt.date(2026, 12, 31), lead_days=3)
+        self.assertEqual(subject, "Free on Sunday: Sunday Museum")
 
     def test_real_data_is_valid(self):
         attractions = fd.load_attractions()
